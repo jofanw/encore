@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENCORE. — Ticket Studio</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a class="skip" href="#main">Skip to Main Content</a>
+
+    <header>
+        <a class="logo" href="index.html">ENCORE.</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Archive</a></li>
+                <li><a href="studio.html" class="active" aria-current="true">Ticket Studio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="studio">
+
+            <div class="studio-header">
+                <h1>Create Your Ticket.</h1>
+                <p>Turn your concert memories into a ticket worth keeping.</p>
+            </div>
+
+            <!-- The form and preview are connected: form changes update this ticket. -->
+            <div class="studio-layout">
+
+    <div class="studio-form">
+        <h2>Concert Details</h2>
+
+        <form id="ticket-form">
+
+            <label for="artist">Artist</label>
+            <input type="text" id="artist">
+
+            <label for="tour">Tour Name</label>
+            <input type="text" id="tour">
+
+            <label for="date">Date</label>
+            <input type="text" id="date">
+
+            <label for="venue">Venue</label>
+            <input type="text" id="venue">
+
+            <label for="song">Favorite Song</label>
+            <input type="text" id="song">
+
+            <label for="memories">My Memories</label>
+            <input type="text" id="memories">
+
+            <label for="ticket-color">Ticket Color</label>
+            <select id="ticket-color">
+                <option value="yellow">Yellow</option>
+                <option value="red">Red</option>
+                <option value="purple">Purple</option>
+                <option value="green">Green</option>
+            </select>
+
+            <button type="submit">Save Ticket</button>
+
+        </form>
+    </div>
+
+            <div class="studio-preview">
+                <h2>Live Preview</h2>
+
+                <div class="ticket yellow" id="preview-ticket">
+                    <div class="ticket-info">
+                        <p class="ticket-label">LIVE MUSIC · ADMIT ONE</p>
+
+                        <h3 id="preview-artist">Artist Name</h3>
+
+                        <p class="ticket-tour" id="preview-tour">
+                            Tour Name
+                        </p>
+
+                        <p id="preview-date">Concert Date</p>
+
+                        <p id="preview-venue">Venue</p>
+                    </div>
+
+                    <div class="ticket-stub">
+                        <p>ENCORE.</p>
+
+                        <img src="images/barcode.png"
+                            alt="" class="barcode">
+
+                        <p>005</p>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+    <p>ENCORE. &copy; 2026 | Designed by Sherry Wang</p>
+    <p>Every ticket tells a story.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

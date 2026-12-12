@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENCORE. — Concert Memory</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a class="skip" href="#main">Skip to Main Content</a>
+
+    <header>
+        <a class="logo" href="index.html">ENCORE.</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Archive</a></li>
+                <li><a href="studio.html">Ticket Studio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="memory">
+            <a class="back-link" href="index.html">← Back to Archive</a>
+
+            <!-- JavaScript fills these ticket details from the selected concert. -->
+            <div class="memory-header">
+                <div class="memory-info">
+                    <p id="memory-number">CONCERT MEMORY / 001</p>
+                    <h1 id="memory-artist">Coldplay</h1>
+                    <p id="memory-tour">Music of the Spheres</p>
+                    <p id="memory-date">November 11, 2023</p>
+                    <p id="memory-venue">Kaohsiung National Stadium</p>
+                </div>
+
+                <div class="ticket yellow" id="memory-ticket">
+                    <div class="ticket-info">
+                        <p class="ticket-label">LIVE MUSIC · ADMIT ONE</p>
+                        <h2 id="ticket-artist">Coldplay</h2>
+                        <p class="ticket-tour" id="ticket-tour">Music of the Spheres</p>
+                        <p id="ticket-date">November 11, 2023</p>
+                        <p id="ticket-venue">Kaohsiung National Stadium</p>
+                    </div>
+
+                    <div class="ticket-stub">
+                        <p>ENCORE.</p>
+                        <img src="images/barcode.png" alt="" class="barcode">
+                        <p id="ticket-number">001</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- JavaScript hides this gallery for a saved custom ticket without photos. -->
+            <div class="memory-gallery" id="memory-gallery">
+                <h2>The Night in Photos</h2>
+                <p>Moments worth remembering.</p>
+
+                <div class="photo-grid">
+                    <img id="photo-1" src="images/coldplay-1.png"
+                        alt="Coldplay concert stadium filled with glowing wristbands">
+
+                    <img id="photo-2" src="images/coldplay-2.png"
+                        alt="Fireworks above the Coldplay concert stage">
+
+                    <img id="photo-3" src="images/coldplay-3.png"
+                        alt="Blue and purple stage lights at the Coldplay concert">
+                </div>
+            </div>
+
+            <div class="memory-details">
+                <div class="favorite-song">
+                    <h2>Favorite Song</h2>
+                    <h3 id="favorite-song">A Sky Full of Stars</h3>
+                    <p id="favorite-artist">Coldplay</p>
+                </div>
+
+                <div class="memory-note">
+                    <h2>My Memories</h2>
+                    <p id="memory-note">
+                        A night filled with music, lights, and unforgettable moments.
+                    </p>
+                </div>
+            </div>            
+
+            <!-- JavaScript shows this button only for a saved custom ticket. -->
+            <button type="button" id="delete-ticket" class="ticket-hidden">
+                Delete Ticket
+            </button>
+
+        </section>
+    </main>
+
+    <footer>
+    <p>ENCORE. &copy; 2026 | Designed by Sherry Wang</p>
+    <p>Every ticket tells a story.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

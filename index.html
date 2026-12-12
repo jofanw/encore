@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENCORE. — Concert Archive</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Lets keyboard users skip the navigation and jump to the main content. -->
+    <a class="skip" href="#main">Skip to Main Content</a>
+
+    <header>
+        <a class="logo" href="index.html">ENCORE.</a>
+
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active" aria-current="true">Archive</a></li>
+                <li><a href="studio.html">Ticket Studio</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main id="main">
+    <section class="hero">
+        <h1>Every ticket tells a story.</h1>
+
+        <p>A collection of live music moments, memories,
+            and the tickets that hold them together.</p>
+
+        <a class="hero-link" href="#collection">
+            My Concert Archive
+        </a>
+    </section>
+
+    <section id="collection">
+        <div class="collection-header">
+            <h2>My Collection</h2>
+            <a class="create-link" href="studio.html">
+                + Create Ticket
+            </a>
+        </div>
+
+        <p>A little piece of every night worth remembering.</p>
+
+        <!-- JavaScript remembers which sample ticket was selected before opening its memory page. -->
+        <div class="ticket-grid" id="ticket-grid">
+            <a class="ticket yellow" id="coldplay" href="memory.html">
+                <div class="ticket-info">
+                    <p class="ticket-label">LIVE MUSIC · ADMIT ONE</p>
+                    <h3>Coldplay</h3>
+                    <p class="ticket-tour">Music of the Spheres</p>
+                    <p>November 11, 2023</p>
+                    <p>Kaohsiung National Stadium</p>
+                </div>
+
+                <div class="ticket-stub">
+                    <p>ENCORE.</p>
+                    <img src="images/barcode.png" alt="" class="barcode">
+                    <p>001</p>
+                </div>
+            </a>
+
+            <a class="ticket red" id="ed-sheeran" href="memory.html">
+                <div class="ticket-info">
+                    <p class="ticket-label">LIVE MUSIC · ADMIT ONE</p>
+                    <h3>Ed Sheeran</h3>
+                    <p class="ticket-tour">Mathematics Tour</p>
+                    <p>February 3, 2024</p>
+                    <p>Kaohsiung National Stadium</p>
+                </div>
+
+                <div class="ticket-stub">
+                    <p>ENCORE.</p>
+                    <img src="images/barcode.png" alt="" class="barcode">
+                    <p>002</p>
+                </div>
+            </a>
+
+            <a class="ticket purple" id="twice" href="memory.html">
+                <div class="ticket-info">
+                    <p class="ticket-label">LIVE MUSIC · ADMIT ONE</p>
+                    <h3>TWICE</h3>
+                    <p class="ticket-tour">THIS IS FOR World Tour</p>
+                    <p>March 20, 2026</p>
+                    <p>Taipei Dome</p>
+                </div>
+
+                <div class="ticket-stub">
+                    <p>ENCORE.</p>
+                    <img src="images/barcode.png" alt="" class="barcode">
+                    <p>003</p>
+                </div>
+            </a>
+
+            <a class="ticket green" id="day6" href="memory.html">
+                <div class="ticket-info">
+                    <p class="ticket-label">LIVE MUSIC · ADMIT ONE</p>
+                    <h3>DAY6</h3>
+                    <p class="ticket-tour">The DECADE</p>
+                    <p>March 7, 2026</p>
+                    <p>NTSU Arena, Linkou</p>
+                </div>
+
+                <div class="ticket-stub">
+                    <p>ENCORE.</p>
+                    <img src="images/barcode.png" alt="" class="barcode">
+                    <p>004</p>
+                </div>
+            </a>
+            
+            <!-- JavaScript fills in and shows this ticket after it is saved. -->
+            <a href="memory.html" class="ticket yellow ticket-hidden" id="new-ticket">
+                <div class="ticket-info">
+                    <p class="ticket-label">LIVE MUSIC · ADMIT ONE</p>
+                    <h3 id="new-artist">Artist Name</h3>
+                    <p class="ticket-tour" id="new-tour">Tour Name</p>
+                    <p id="new-date">Concert Date</p>
+                    <p id="new-venue">Venue</p>
+                </div>
+
+                <div class="ticket-stub">
+                    <p>ENCORE.</p>
+                    <img src="images/barcode.png" alt="" class="barcode">
+                    <p>005</p>
+                </div>
+            </a>
+            
+        </div>
+    </section>
+
+    </main> 
+
+    <footer>
+    <p>ENCORE. &copy; 2026 | Designed by Sherry Wang</p>
+    <p>Every ticket tells a story.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

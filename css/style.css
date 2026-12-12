@@ -1,0 +1,491 @@
+/* Global Styles */
+
+/* Include padding and borders within each element's set width and height. */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #F4F0E6;
+    color: #22221F;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    color: #22221F;
+}
+
+/* Header and Navigation */
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid #D9D3C7;
+}
+
+.logo {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 40px;
+    font-style: italic;
+    text-decoration: none;
+}
+
+nav ul {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: end;
+    gap: 24px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Accessibility */
+
+/* Reveal the skip link when focused and show outlines on focused controls. */
+
+.skip {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background-color: #22221F;
+    color: #FFFFFF;
+    padding: 10px;
+}
+
+.skip:focus {
+    top: 10px;
+}
+
+a:focus,
+button:focus {
+    outline: 3px solid #22221F;
+}
+
+/* Hero Section */
+
+/* Source: MDN CSS backgrounds: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Backgrounds_and_borders
+   The hero image fills the section and stays centered. */
+
+.hero {
+    background-color: #22221F;
+    background-image: url("../images/hero-concert.png");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    padding: 80px 5%;
+}
+
+.hero h1 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 60px;
+    font-style: italic;
+    text-transform: uppercase;
+    max-width: 420px;
+    margin: 0 0 20px;
+    line-height: 1.1;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+.hero-link {
+    display: inline-block;
+    background-color: #E5D8C4;
+    color: #22221F;
+    padding: 12px 24px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-link:hover {
+    background-color: #FFFFFF;
+}
+
+.hero-link:focus {
+    outline: 3px solid #FFFFFF;
+}
+
+/* Ticket Collection */
+
+#collection {
+    padding: 40px 5%;
+}
+
+.collection-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 15px;
+}
+
+.collection-header h2 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 36px;
+    text-transform: uppercase;
+    margin: 0;
+    line-height: 1.2;
+}
+
+#collection > p {
+    margin: 15px 0 0 0;
+}
+
+.create-link {
+    background-color: #22221F;
+    color: #FFFFFF;
+    padding: 12px 20px;
+    text-decoration: none;
+}
+
+.ticket-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #22221F;
+    color: #F4F0E6;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Show the ticket collection in two columns on wider screens. */
+@media screen and (min-width: 768px) {
+    .ticket-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Ticket Design */
+/* Split each ticket into a wide details area and a narrow stub. */
+
+.ticket {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    color: #22221F;
+    text-decoration: none;
+    border: 1px solid #22221F;
+}
+
+.ticket:hover {
+    outline: 2px solid #22221F;
+}
+
+.ticket-info {
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #22221F;
+}
+
+.ticket-info h2, .ticket-info h3 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 32px;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+.ticket-info p {
+    margin: 6px 0;
+}
+
+.ticket-label {
+    font-size: 12px;
+    font-weight: bold;
+    border-bottom: 1px solid #22221F;
+    padding: 0 0 8px 0;
+}
+
+.ticket-tour {
+    border-bottom: 1px solid #22221F;
+    padding: 0 0 8px 0;
+}
+
+.ticket-stub {
+    border-left: 2px dashed #22221F;
+    padding: 10px;
+    text-align: center;
+}
+
+.ticket-stub p:first-child {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-style: italic;
+    font-size: 20px;
+}
+
+.barcode {
+    width: 60%;
+    margin: 10px 0;
+}
+
+.yellow {
+    background-color: #DDB64E;
+}
+
+.green {
+    background-color: #A6B599;
+}
+
+.red {
+    background-color: #C87560;
+}
+
+.purple {
+    background-color: #C4B1D2;
+}
+
+/* Concert Memory Page */
+
+.memory {
+    padding: 40px 5%;
+}
+
+.back-link {
+    display: inline-block;
+    margin: 0 0 30px 0;
+}
+
+.memory-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.memory-info h1 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 60px;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin: 15px 0;
+}
+
+.memory-info p {
+    margin: 8px 0;
+}
+
+/* Place the concert details beside the ticket on wider screens. */
+@media screen and (min-width: 768px) {
+    .memory-header {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Concert Photo Gallery */
+
+.memory-gallery {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #22221F;
+}
+
+.memory-gallery h2 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 36px;
+    text-transform: uppercase;
+}
+
+.memory-gallery p {
+    margin: 10px 0 20px 0;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.photo-grid img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Show the photo gallery in three columns on wider screens. */
+@media screen and (min-width: 768px) {
+    .photo-grid {
+        grid-template-columns: 1fr 1fr 1fr;   
+        gap: 15px;
+    }
+}
+
+/* Favorite Song and Memories */
+
+.memory-details {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+}
+
+.favorite-song,
+.memory-note {
+    border: 1px solid #22221F;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+
+.favorite-song {
+    background-color: #E5D8C4;
+}
+
+.memory-details h2 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 28px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #22221F;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.favorite-song h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.memory-details p {
+    line-height: 1.5;
+}
+
+/* Place the song and memory sections side by side on wider screens. */
+@media screen and (min-width: 768px) {
+    .memory-details {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .favorite-song {
+        margin-right: 20px;
+    }
+}
+
+/* Ticket Studio Page */
+
+.studio {
+    padding: 40px 5%;
+}
+
+.studio-header h1 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 48px;
+    text-transform: uppercase;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.studio-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.studio-layout h2 {
+    font-family: Impact, "Arial Narrow", sans-serif;
+    font-size: 28px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* Concert Details Form */
+
+.studio-form {
+    border: 1px solid #22221F;
+    padding: 25px;
+}
+
+.studio-form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.studio-form input,
+.studio-form select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #22221F;
+    background-color: #FFFFFF;
+    color: #22221F;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.studio-form button {
+    width: 100%;
+    background-color: #22221F;
+    color: #FFFFFF;
+    padding: 12px;
+    border: 1px solid #22221F;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.studio-form button:hover {
+    background-color: #444444;
+}
+
+.studio-form input:focus,
+.studio-form select:focus {
+    outline: 3px solid #22221F;
+}
+
+/* Live Preview */
+
+.studio-preview .ticket {
+    width: 100%;
+}
+
+/* Responsive Ticket Studio */
+/* Place the form and preview side by side on wider screens. */
+
+@media screen and (min-width: 768px) {
+    .studio-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* Hide Unsaved Ticket */
+
+.ticket-hidden {
+    display: none;
+}
+
+/* Delete Ticket Button */
+
+#delete-ticket {
+    background-color: #F4F0E6;
+    color: #963C32;
+    border: 1px solid #963C32;
+    padding: 12px 20px;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+#delete-ticket:hover {
+    background-color: #963C32;
+    color: #FFFFFF;
+}
